@@ -1,0 +1,32 @@
+﻿# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Runtime/local data
+*.db
+*.sqlite
+*.sqlite3
+data/
+logs/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Internal pre-development design documentation (not public runtime)
+docs/
+design/
+operations/
